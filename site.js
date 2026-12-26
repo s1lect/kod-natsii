@@ -32,7 +32,7 @@ const D = {
 
  plyatsok: { name: 'Пляцок «Старий Львів»', short: 'Пляцок', f: '#f6be61', g: 'linear-gradient(#f6bd5b,#f8c062 25%,#f9c364 50%,#fac365 75%,#f6be61)', gm: '#f5b64c', top: '#f6bd5b', o: '#1b1216', thread: '#c4122f', tone: 'dark', sugar: 430, tag: 'Шістнадцять шарів: мед, шоколад, горіхи, чорнослив. Львівська класика для великої гостини.',
   lead: 'Мед, шоколад, горіхи, чорнослив і крем. Шістнадцять шарів, як поверхи старої кам\'яниці.',
-  pic: ['plyatsok-2', 'Шари пляцка зблизька', [[72, 3.4, 'Глазур: молочний шоколад і сметана'], [24, 9.6, 'Шоколадно-медовий корж'], [74, 16, 'Білий заварний крем'], [28, 26, 'Крем зі згущеним молоком'], [64, 42, 'Білковий корж: горіхи й чорнослив']]],
+  pic: ['plyatsok-2', 'Шари пляцка зблизька', [[74, 6.5, 'Шоколадна глазур'], [24, 9.6, 'Шоколадно-медовий корж'], [74, 16, 'Білий заварний крем'], [28, 26, 'Крем зі згущеним молоком'], [64, 42, 'Білковий корж: горіхи й чорнослив']]],
   h: 'Пиріг, який печуть на всю вулицю',
   tale: ['У Галичині є окреме слово для випічки, яку печуть цілою бляхою й ріжуть на порційні шматочки: пляцок. Воно прийшло з польської, де означає плаский пиріг або корж. Торт ставлять одному імениннику, а пляцка має вистачити всім.', 'Перед Різдвом львівські господині починають пекти заздалегідь, і в кожної є своя родинна тека з рецептами. «Старий Львів» треба ще й уміти чекати: він смакує, коли коржі вбрали крем.', 'Рецепт галицький, а стіл наш, степанівський. Код нації складається з усіх країв одразу. Та й солодке нам не чуже: у Степанівці понад сто років стояв цукровий завод.'],
   code: 'Ромб складено точно за порядком шарів: шоколад, білий крем, шоколад, крем зі згущенкою, горіховий корж і далі до глазурі.',
@@ -52,7 +52,19 @@ const D = {
   how: [['Залийте желатин', 'Змішайте желатин із водою й лишіть набухати на 10–15 хвилин.'], ['Запечіть яблука', 'Помийте, очистьте, наріжте шматочками. Печіть 15–20 хвилин при 170 °C, поки стануть м\'якими.'], ['Зробіть пюре', 'До гарячих яблук додайте пудру або мед і збийте блендером до гладкості. Одразу вмішайте желатин, щоб він розчинився.'], ['Охолодіть', 'Накрийте плівкою впритул. Коли пюре вистигне, поставте його в холодильник, щоб загусло.'], ['Збийте в хмару', 'Збивайте міксером, доки маса посвітлішає й помітно збільшиться.'], ['Застудіть і наріжте', 'Розрівняйте у формі з пергаментом, знову охолодіть до твердості. Наріжте кубиками.']],
   good: ['Основа десерту яблука, а в них є клітковина, зокрема пектин.', 'Немає борошна, масла та яєць.', 'Одна ложка пудри на 800 г яблук.'],
   easy: ['Візьміть солодкі яблука й спробуйте зовсім без пудри.', 'Додайте корицю: смак стає солодшим без цукру.', 'Не чистьте шкірку, якщо маєте потужний блендер: клітковини буде більше.', 'Порція: три-чотири кубики.'],
-  all: 'серед продуктів немає глютену, молока, яєць і горіхів. Желатин тваринний, тож вегетаріанцям не підійде.' }
+  all: 'серед продуктів немає глютену, молока, яєць і горіхів. Желатин тваринний, тож вегетаріанцям не підійде.' },
+
+ uzvar: { name: 'Узвар', short: 'Узвар', f: '#3a0d26', g: 'linear-gradient(#33091d,#33091f 27%,#370c24 50%,#47142a 75%,#45142a)', gm: '#33091e', top: '#33091d', o: '#fff', thread: '#8a3a6e', sugar: 0, tag: 'Яблука, груші й чорнослив віддають воді все літо. Глечик, що пасує до кожної страви меню.',
+  lead: 'Сушені яблука, груші й чорнослив, трохи меду й жодної ложки цукру. Глечик ставлять посеред столу, бо він пасує до всього.',
+  pic: ['uzvar-2', 'Покуть у хаті: глечик узвару та миска куті стоять на сіні, поруч дідух і свічка', [[24, 13, 'Дідух'], [41.5, 62, 'Узвар'], [71.5, 79, 'Кутя'], [25, 91, 'Сіно']]],
+  h: 'Кво-кво, узвар на покуть!',
+  tale: ['На Святвечір узвар ставили поруч із кутею на покуті, у найпочеснішому кутку хати, просто на сіно. Поки миску й глечик несли, діти квокали, як квочка, щоб у господарстві велися кури.', 'На Сумщині його заварювали із сушених яблук і груш, а інколи таким відваром заливали й кутю. Так сад, зібраний восени, повертався на стіл посеред зими.', 'У нашому меню узвар збирає всіх докупи. Яблуко він ділить із хмаринками, чорнослив і мед із пляцком, а поруч із солодкою зіркою та налисниками просто дає перевести подих.'],
+  code: 'Глечик згори: посередині крапля меду, довкола плавають яблука, жовті груші та темні копчені, по вінцях біжить блакитна вода, а по кутах лежить чорнослив.',
+  ing: [['Усе, що потрібно', [[2.5, 'л', 'вода', 'milk'], [110, 'г', 'сушені яблука', 'red'], [80, 'г', 'сушені груші', 'yolk'], [50, 'г', 'чорнослив без кісточок', 'plum'], [50, 'г', 'копчена груша (для легкого димку)', 'nut'], [[4, 6], 'ст. л.', 'мед', 'gold']]]],
+  how: [['Промийте', 'Переберіть сухофрукти й добре промийте їх під проточною водою.'], ['Залийте', 'Складіть яблука, груші, чорнослив і копчену грушу в каструлю. Залийте холодною водою.'], ['Зваріть', 'Доведіть до кипіння й варіть на слабкому вогні 20–30 хвилин. Бурхливо кипіти узвар не повинен. З окропом працюйте разом із дорослими.'], ['Додайте мед', 'Зніміть з вогню, дайте охолонути до теплого й тоді розмішайте мед. Почніть із меншої кількості та скуштуйте.'], ['Настояйте', 'Накрийте кришкою й лишіть щонайменше на 4 години, а краще на ніч: смак і колір стануть глибшими.'], ['Подайте', 'Перелийте в глечик разом із фруктами. Смачно і теплим, і холодним.']],
+  good: ['Білого цукру немає зовсім: солодкість дають фрукти та трохи меду.', 'Фрукти з дна теж їжте: у них лишається клітковина.', 'Заміна солодкій газованці, яку легко зварити на весь клас.'],
+  easy: ['Візьміть удвічі менше меду або зваріть зовсім без нього: груша й чорнослив солодкі самі.', 'Для кислинки киньте жменю сушеної вишні чи шипшини.', 'Немає копченої груші? Додайте стільки ж звичайної сушеної.', 'Порція: одна склянка.'],
+  all: 'мед. Дітям до року мед не можна, для них узвар варять без нього. Глютену, молока, яєць і горіхів серед продуктів немає.' }
 };
 const order = Object.keys(D);
 
@@ -80,6 +92,8 @@ function stitch(cv, cells, s, ms = 0) {
 const ring = (x, y) => Math.max(Math.abs(x), Math.abs(y)) * 10 + (Math.atan2(y, x) + Math.PI);
 
 const APPLE = ['......gg...', '.....gg....', '..rrrnrrr..', '.rrrrnrrrr.', 'rrwrrrrrrrr', 'rwrrrrrrrrr', 'rwrrrrrrrrd', 'rrrrrrrrrrd', '.rrrrrrrrd.', '..rrrrrrd..', '...rr.rd...'];
+const PEAR = ['...n...', '...n...', '..yyy..', '..ywy..', '.yywyy.', 'yywyyyy', 'yyyyyyn', 'yyyyyyn', '.yyyyn.'];
+const JUG = ['..bbbbb....', '...bbb.....', '...bab.....', '...bab.bb..', '..baaabb.b.', '.baaaaab.b.', 'baadaaaab.b', 'baaaaadab.b', 'badaaaaabb.', 'baaaadaab..', '.baaaaab...', '..bbbbb....'];
 const apple = { g: 'green', r: 'red', n: 'nut', w: 'sugar', d: 'plum' };
 // a >= b >= 0: восьма частка орнаменту
 const star = (a, b, n) => { const p = a - b, e = Math.min(p - 1, b - 1, n - p, n - b); return p > 0 && b > 0 && p <= n && b <= n ? e : -1; };
@@ -112,6 +126,15 @@ const ORN = {
     const c = (cx, cy) => APPLE[y - cy + 5]?.[x - cx + 5]; for (const [cx, cy] of [[-11, -11], [11, -11], [-11, 11], [11, 11]]) { const k = c(cx, cy); if (k && k !== '.') return apple[k]; }
     if (b === 0 && a < 17) return a % 4 === 0 ? 'sugar' : 'milk'; if (a - b === 0 && a < 5) return 'milk'; if (b === 1 && (a === 7 || a === 11)) return 'milk'; if (b === 2 && (a === 8 || a === 12)) return 'sugar'; if (b === 1 && a === 3) return 'sugar';
     if (a === 20) return b % 3 ? 'green' : 'apple'; if (a === 19) return b % 3 === 0 ? 'green' : null; return null;
+  },
+  uzvar(x, y) {
+    const ax = Math.abs(x), ay = Math.abs(y), a = Math.max(ax, ay), b = Math.min(ax, ay), r = Math.hypot(x, y), m = ax + ay;
+    if (m <= 4) return m === 4 || m === 2 || m === 0 ? 'gold' : m === 3 ? null : 'plum';
+    const q = Math.hypot(a - 10, b); if (q < 3.7) return q > 2.4 ? 'red' : q < .8 ? 'nut' : q < 1.5 ? 'nut' : 'sugar';
+    const p = PEAR[y + (y < 0 ? 12 : -4)]?.[x + (x < 0 ? 11 : -5)]; if (p && p !== '.') return p === 'w' ? 'gold' : y > 0 ? 'nut' : p === 'n' ? 'nut' : 'yolk';
+    if (r > 15.4 && r < 16.5) return 'milk'; if (r > 17.3 && r < 18.4) return b % 4 < 2 ? 'milk' : null;
+    const c = Math.abs(a - 16) + Math.abs(b - 16); if (c <= 3) return c === 3 ? 'plum' : c === 1 ? 'plum' : c === 0 ? 'gold' : null;
+    if (a === 20) return b % 4 === 0 ? 'gold' : 'plum'; return null;
   }
 };
 function ornament(cv, id, only, ms = 0) {
@@ -124,7 +147,8 @@ const BAND = {
   zirka: [18, (x, y) => { const X1 = Math.abs(x - 8), Y = Math.abs(y - 8), e = star(Math.max(X1, Y), Math.min(X1, Y), 4); if (e >= 0) return e ? 2 : 1; if (Y > 5 && X1 > 6) return (X1 + Y) % 2 ? 0 : 1; const d = Math.abs(x - 17) + Y; return d <= 3 ? (d === 3 ? 1 : d === 0 ? 2 : 0) : 0; }],
   nalysnyky: [18, (x, y) => { const r = Math.hypot(x - 8, y - 8), t = Math.atan2(y - 8, x - 8) / 6.283 + .5; if (r <= 8.4) { const q = r - t * 3; return ((q % 3) + 3) % 3 < 1.4 ? 1 : q < 2 ? 2 : 0; } const d = Math.abs(x - 17) + Math.abs(y - 8); return d < 3 ? 2 : 0; }],
   plyatsok: [18, (x, y) => { const d = Math.abs(x - 8) + Math.abs(y - 8); if (d < 9) return d % 3 === 0 ? 1 : d % 3 === 1 ? 2 : 0; const c = Math.min(Math.abs(x - 17), Math.abs(x + 1)) + Math.min(y, 16 - y); return c < 6 ? (c % 2 ? 0 : 1) : 0; }],
-  khmarynky: [18, (x, y) => { const k = APPLE[y - 3]?.[x - 3]; if (k && k !== '.') return k === 'g' || k === 'w' || k === 'n' ? 2 : 1; const d = Math.abs(x - 17), v = Math.abs(y - 8); return (d === 0 && v < 5) || (d === v && v < 4) || (v === 0 && d < 3) ? 2 : 0; }]
+  khmarynky: [18, (x, y) => { const k = APPLE[y - 3]?.[x - 3]; if (k && k !== '.') return k === 'g' || k === 'w' || k === 'n' ? 2 : 1; const d = Math.abs(x - 17), v = Math.abs(y - 8); return (d === 0 && v < 5) || (d === v && v < 4) || (v === 0 && d < 3) ? 2 : 0; }],
+  uzvar: [18, (x, y) => { const k = JUG[y - 2]?.[x - 2]; if (k && k !== '.') return k === 'b' ? 1 : k === 'a' ? 2 : 0; const d = Math.abs(x - 16), v = Math.abs(y - 8); return d + v < 3 ? (d + v === 2 ? 1 : 2) : d === 0 && (v === 5 || v === 6) ? 2 : 0; }]
 };
 function band(id, y0, w, s, c1, c2) { const [P, f] = BAND[id], n = Math.ceil(w / s / 2 / P) * P + P, off = w / 2 - 8.5 * s, out = []; for (let x = -n; x < n; x++) { const px = off + x * s; if (px < -s || px > w) continue; const m = ((x % P) + P) % P; for (let y = 0; y < 17; y++) { const k = f(m, y); if (k) out.push([px, y0 + y * s, k === 1 ? c1 : c2]); } } return out; }
 
@@ -147,12 +171,12 @@ function village(c, ms) { const m = code(c.dataset.vil), w = fit(c)[1], s = w / 
 
 /* ---------- живе фото: [комп'ютер x y розмір], [телефон x y розмір] у відсотках ---------- */
 const FIRE = {
-  hero: [[55.1, 25.5, 9, 26.9, 19.2, 15], [95.9, 22.8, 9, 88.3, 17.6, 15], [99.4, 26, 9, 93.8, 20, 15]], zirka: [[84.6, 1.2, 11, 72.8, 37, 17]],
-  nalysnyky: [[92, 19, 11, 87, 46.4, 17]], plyatsok: [[85.5, 6, 11, 84.5, 40.5, 17]], khmarynky: [[92.1, 9, 11, 89.2, 43.4, 17]], koliada: [[56.3, 17.6, 30, 56.3, 17.6, 30], [85.4, 41.5, 11, 85.4, 41.5, 11]]
+  hero: [[52.8, 26.2, 9, 31.3, 16.9, 13], [95.1, 23.9, 9, 92.9, 15.5, 13], [98.6, 27, 9, 98, 17.5, 13]], zirka: [[84.6, 1.2, 11, 72.8, 37, 17]],
+  nalysnyky: [[92, 19, 11, 87, 46.4, 17]], plyatsok: [[85.5, 6, 11, 84.5, 40.5, 17]], khmarynky: [[92.1, 9, 11, 89.2, 43.4, 17]], uzvar: [[92.8, 9.6, 11, 88, 32.6, 17]], 'uzvar-2': [[91.1, 35.4, 14, 91.1, 35.4, 14]], koliada: [[56.3, 17.6, 30, 56.3, 17.6, 30], [85.4, 41.5, 11, 85.4, 41.5, 11]]
 };
-const PANES = [[78.9, 3.8, 7.6, 11.6, 61, 2.6, 11.6, 9.2], [88.4, 2.8, 7.8, 12.3, 76.3, 2.5, 12.6, 9.1], [78.9, 17.9, 7.6, 12.2, 61, 14, 11.8, 8.3], [88.4, 17.5, 7.9, 13.2, 76.3, 13.8, 12.8, 8.8]];
+const PANES = [[77.2, 3.4, 7.8, 12.6, 66.7, 2.2, 11.3, 8.1], [87, 2.4, 8.5, 13.2, 81, 1.5, 12.4, 8.6], [77.2, 18.4, 7.9, 12.8, 66.7, 11.9, 11.5, 8.3], [87.1, 18, 8.3, 13.8, 81.1, 11.7, 12.2, 8.9]];
 const fire = id => FIRE[id].map(([x, y, r, a, b, q]) => `<span class="glow" style="--x:${x}%;--y:${y}%;--r:${r}%;--mx:${a}%;--my:${b}%;--mw:${q}%"></span>`).join('');
-$('.hero .fr').insertAdjacentHTML('beforeend', fire('hero') + '<span class="glow cold" style="--x:92.8%;--y:6%;--r:3.6%;--mx:82.9%;--my:5.35%;--mw:6.5%"></span>' + PANES.map(p => `<span class="pane" style="${['x', 'y', 'w', 'h', 'mx', 'my', 'mw', 'mh'].map((k, i) => `--${k}:${p[i]}%`).join(';')}"></span>`).join(''));
+$('.hero .fr').insertAdjacentHTML('beforeend', fire('hero') + '<span class="glow cold" style="--x:91.7%;--y:6.2%;--r:3.6%;--mx:88%;--my:4%;--mw:5.6%"></span>' + PANES.map(p => `<span class="pane" style="${['x', 'y', 'w', 'h', 'mx', 'my', 'mw', 'mh'].map((k, i) => `--${k}:${p[i]}%`).join(';')}"></span>`).join(''));
 /* сніг із хрестиків, малюється тільки поки його видно */
 function flakes(cv) {
   if (calm) return; let on = false, g, w, h, F, last = 0; const col = cv.dataset.c;
@@ -174,11 +198,11 @@ $('#sugar').innerHTML = [...order].sort((a, b) => D[b].sugar - D[a].sugar).map(i
 const ctl = id => (D[id].ctl ? `<label class="ctl" for="r-${id}">${D[id].ctl[0]}<input type="range" id="r-${id}" min="0" max="100" value="100"><span><i style="font-style:normal">${D[id].ctl[1]}</i><i style="font-style:normal">${D[id].ctl[2]}</i></span></label>` : '') + '<button class="btn" data-go>До рецепта</button>';
 $('#pages').innerHTML = order.map((id, i) => {
   const d = D[id], nx = order[i + 1], n = nx ? D[nx] : HERO;
-  return `<article class="view" id="v-${id}" data-tone="${d.tone || 'light'}" style="--field:${d.f};--on:${d.o};--num:${id === 'plyatsok' ? '#c4122f' : id === 'zirka' ? '#8a0716' : id === 'khmarynky' ? '#2f6b34' : '#1d4e9e'}" hidden>
+  return `<article class="view" id="v-${id}" data-tone="${d.tone || 'light'}" style="--field:${d.f};--on:${d.o};--num:${id === 'plyatsok' ? '#c4122f' : id === 'zirka' ? '#8a0716' : id === 'khmarynky' ? '#2f6b34' : id === 'uzvar' ? '#7a2a5e' : '#1d4e9e'}" hidden>
 <section class="top ph" style="--g:${d.g};--o:${d.o};--gm:${d.gm}"><div class="t"><h1 tabindex="-1">${d.name}</h1><p>${d.lead}</p></div>
 ${id === 'zirka' ? `<div class="pic"><div class="fr" id="oven">${src('zirka-raw')}${src('zirka', 'Різдвяна зірка з маком на тарілці', true, 'bake')}${fire(id)}</div></div>` : pic(id, d.name, true, fire(id))}${id === 'khmarynky' ? '<canvas class="flakes" data-c="#ffffff" aria-hidden="true"></canvas>' : ''}<div class="low">${ctl(id)}</div></section>
 <div class="rush"><canvas data-band="${id}" aria-hidden="true"></canvas></div>
-<section class="tale"><div class="w"><h2>${d.h}</h2>${d.tale.map(t => `<p>${t}</p>`).join('')}</div><figure class="${id === 'plyatsok' ? 'cake' : d.pic[2].length ? '' : 'tall'}"><div>${src(d.pic[0], d.pic[1], true, '', false)}${id === 'zirka' ? fire('koliada') : ''}${id === 'plyatsok' ? CUT.slice(1).map((b, i) => `<b class="lay" style="--a:${Math.max(0, CUT[i] - .25)}%;--b:${100 - b}%;--n:${CUT.length - 2 - i}"></b>`).join('') : ''}${d.pic[2].map(([x, y, t], n) => `<i style="left:${x}%;top:${y}%;--n:${n}">${t}</i>`).join('')}</div></figure></section>
+<section class="tale"><div class="w"><h2>${d.h}</h2>${d.tale.map(t => `<p>${t}</p>`).join('')}</div><figure class="${id === 'plyatsok' ? 'cake' : d.pic[2].length ? '' : 'tall'}"><div>${src(d.pic[0], d.pic[1], true, '', false)}${id === 'zirka' ? fire('koliada') : id === 'uzvar' ? fire('uzvar-2') : ''}${id === 'plyatsok' ? CUT.slice(1).map((b, i) => `<b class="lay" style="--a:${Math.max(0, CUT[i] - .25)}%;--b:${100 - b}%;--n:${CUT.length - 2 - i}"></b>`).join('') : ''}${d.pic[2].map(([x, y, t], n) => `<i style="left:${x}%;top:${y}%;--n:${n}">${t}</i>`).join('')}</div></figure></section>
 <section class="band rec"><div class="in"><div class="rg">
 <div class="code"><canvas class="orn" data-orn="${id}" role="img" aria-label="Вишитий код страви. ${d.code}"></canvas><p class="say" aria-live="polite">${d.code}</p></div>
 <div class="ing"><h2 style="margin-bottom:20px">Продукти й нитки</h2><div class="mul" role="group" aria-label="Скільки рецептів готуємо"><span>Готуємо</span>${[1, 2, 4].map(k => `<button data-k="${k}" aria-pressed="${k === 1}">×${k}</button>`).join('')}</div>
@@ -247,12 +271,15 @@ const needle = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersec
 // fresh: сторінку щойно відкрили, полотна чекають, доки їх побачать; інакше (зміна ширини) малюємо одразу
 function paint(id, fresh) {
   const v = $('#v-' + id), byX = l => l.sort((a, b) => a[0] - b[0]), put = (c, sew) => { c.sew = sew; if (fresh && !calm) { c.sewn = false; runs.set(c, {}); fit(c); needle.unobserve(c); needle.observe(c); } else if (c.sewn || calm) sew(false); };
+  labels(v);
   if (id === 'start') { put($('[data-strip]'), a => { const c = $('[data-strip]'), [, w, h] = fit(c), s = h / 19; stitch(c, band('zirka', s, w, s, C.red, C.ink), s, a && 1100); }); $$('[data-vil]').forEach(c => put(c, a => village(c, a && 800))); }
   $$('canvas[data-orn]', v).forEach(c => put(c, a => ornament(c, id, $('.ing button[aria-pressed=true][data-c]', v)?.dataset.c, a && 1500)));
-  $$('canvas[data-band]', v).forEach(c => put(c, a => { const [, w, h] = fit(c), s = h / 19; stitch(c, band(id, s, w, s, id === 'plyatsok' ? '#1b1216' : '#ffffff', { zirka: '#f6c838', nalysnyky: '#f6c838', plyatsok: '#c4122f', khmarynky: '#a8cf45' }[id]), s, a && 1100); }));
-  if (id === 'kod') { const c = $('#towel'), w = c.clientWidth, s = Math.max(6, Math.min(13, w / 110)); c.style.height = s * 81 + 'px'; put(c, a => { fit(c); const l = order.flatMap((o, i) => band(o, s * (3 + i * 19.5), w, s, i === 1 ? C.ink : C.red, i === 1 ? C.red : C.ink)); for (let x = 0; x < w / s; x++) for (const y of [s, s * 79.2]) l.push([x * s, y, C[x % 2 ? 'red' : 'ink']]); stitch(c, byX(l), s, a && 1900); }); pad.draw(); }
+  $$('canvas[data-band]', v).forEach(c => put(c, a => { const [, w, h] = fit(c), s = h / 19; stitch(c, band(id, s, w, s, id === 'plyatsok' ? '#1b1216' : '#ffffff', { zirka: '#f6c838', nalysnyky: '#f6c838', plyatsok: '#c4122f', khmarynky: '#a8cf45', uzvar: '#f0a030' }[id]), s, a && 1100); }));
+  if (id === 'kod') { const c = $('#towel'), w = c.clientWidth, s = Math.max(6, Math.min(13, w / 110)); c.style.height = s * 100.5 + 'px'; put(c, a => { fit(c); const l = order.flatMap((o, i) => band(o, s * (3 + i * 19.5), w, s, i === 1 ? C.ink : C.red, i === 1 ? C.red : C.ink)); for (let x = 0; x < w / s; x++) for (const y of [s, s * 98.7]) l.push([x * s, y, C[x % 2 ? 'red' : 'ink']]); stitch(c, byX(l), s, a && 1900); }); pad.draw(); }
 }
 $$('.flakes').forEach(flakes);
+// підписи на фото не вилазять за його край
+function labels(v) { $$('.tale figure', v).forEach(f => { const W = f.clientWidth, box = f.firstElementChild, w = box.offsetWidth; $$('i', f).forEach(i => { i.style.marginLeft = ''; const x = (W - w) / 2 + parseFloat(i.style.left) / 100 * w, half = i.offsetWidth / 2 + 8; i.style.marginLeft = Math.max(half, Math.min(W - half, x)) - x + 'px'; }); }); }
 // поки фото не видно, полум'я і сніг на ньому стоять
 if (!calm) { const rest = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('rest', !e.isIntersecting))); $$('.fr,.tale figure').forEach(f => $('.glow', f) && rest.observe(f)); }
 if (calm) $$('.tale figure,.xs').forEach(e => e.classList.add('built', 'sewn'));
@@ -329,5 +356,6 @@ function intro() {
 }
 intro();
 route(true);
+document.fonts?.ready.then(() => labels($('#v-' + cur)));
 addEventListener('load', () => setTimeout(() => order.forEach(load), 600));
 }
